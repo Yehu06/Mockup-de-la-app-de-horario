@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="horario.css">
+</head>
+<body>
+    <form>
+        <div class="cabecera">
+            <h1>Alta horario</h1>
+            <div class="clase">
+                <label>Clase</label>
+                <input type="text" placeholder="1DAW" disabled>
+            </div>   
+        </div>
+        
+    <div class="horario">
+      <h2>Horario semanal</h2>
+      <table>
+        <thead>
+          <tr>
+            <th></th>
+            <th>Lunes</th>
+            <th>Martes</th>
+            <th>Miércoles</th>
+            <th>Jueves</th>
+            <th>Viernes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>1ª hora</th>
+            <td>
+              <select name="asignatura[lunes][1]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[lunes][1]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+            <td>
+              <select name="asignatura[martes][1]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[martes][1]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+            <td>
+              <select name="asignatura[miercoles][1]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[miercoles][1]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+            <td>
+              <select name="asignatura[jueves][1]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[jueves][1]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+            <td>
+              <select name="asignatura[viernes][1]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[viernes][1]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <th>2ª hora</th>
+            <td>
+              <select name="asignatura[lunes][2]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[lunes][2]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+            <td>
+              <select name="asignatura[martes][2]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[martes][2]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+            <td>
+              <select name="asignatura[miercoles][2]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[miercoles][2]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+            <td>
+              <select name="asignatura[jueves][2]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[jueves][2]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+            <td>
+              <select name="asignatura[viernes][2]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[viernes][2]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <th>3ª hora</th>
+            <td>
+              <select name="asignatura[lunes][3]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[lunes][3]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+            <td>
+              <select name="asignatura[martes][3]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[martes][3]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+            <td>
+              <select name="asignatura[miercoles][3]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[miercoles][3]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+            <td>
+              <select name="asignatura[jueves][3]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[jueves][3]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+            <td>
+              <select name="asignatura[viernes][3]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[viernes][3]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+          </tr>
+          <tr class="recreo">
+            <th>Recreo</th>
+            <td colspan="5">11:00 - 11:30</td>
+          </tr>
+          <tr>
+            <th>4ª hora</th>
+            <td>
+              <select name="asignatura[lunes][4]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[lunes][4]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+            <td>
+              <select name="asignatura[martes][4]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[martes][4]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+            <td>
+              <select name="asignatura[miercoles][4]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[miercoles][4]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+            <td>
+              <select name="asignatura[jueves][4]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[jueves][4]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+            <td>
+              <select name="asignatura[viernes][4]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[viernes][4]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <th>5ª hora</th>
+            <td>
+              <select name="asignatura[lunes][5]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[lunes][5]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+            <td>
+              <select name="asignatura[martes][5]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[martes][5]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+            <td>
+              <select name="asignatura[miercoles][5]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[miercoles][5]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+            <td>
+              <select name="asignatura[jueves][5]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[jueves][5]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+            <td>
+              <select name="asignatura[viernes][5]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[viernes][5]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <th>6ª hora</th>
+            <td>
+              <select name="asignatura[lunes][6]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[lunes][6]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+            <td>
+              <select name="asignatura[martes][6]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[martes][6]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+            <td>
+              <select name="asignatura[miercoles][6]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[miercoles][6]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+            <td>
+              <select name="asignatura[jueves][6]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[jueves][6]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+            <td>
+              <select name="asignatura[viernes][6]">
+                <option value="">— Asignatura —</option>
+                <option value="1">Programación</option>
+                <option value="2">Entornos de desarrollo</option>
+                <option value="3">Bases de datos</option>
+                <option value="4">Sistemas informáticos</option>
+                <option value="5">Lenguaje de marcas</option>
+                <option value="6">Inglés</option>
+                <option value="7">Tutoría</option>
+              </select>
+              <select name="profesor[viernes][6]">
+                <option value="">— Profesor —</option>
+                <option value="1">Paco</option>
+                <option value="2">Chema</option>
+                <option value="3">Lucía</option>
+                <option value="4">Antonio</option>
+                <option value="5">Marta</option>
+              </select>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+        
+    <div class="botones">
+
+      <a href="clases.html" class="boton Cancelar">Cancelar</a>
+      <button type="submit" class="boton Guardar">Guardar horario</button>
+
+    </div>
+    </form>
+</body>
+</html>
